@@ -2,26 +2,6 @@
   {
     "source": "Polar Bear Music Club",
     "venue": "Polar Bear Music Club",
-    "url": "https://www.polarbearmusicclub.co.uk/whatson/wired-djs-every-saturday-12-december-2026",
-    "title": "WIRED - DJS EVERY SATURDAY NIGHT",
-    "start": "2026-12-12T22:30:00.000Z",
-    "end": "2026-12-13T02:30:00.000Z",
-    "dateText": "12 December 2026",
-    "timeText": "2:30 am",
-    "address": "229 Spring Bank, Hull, HU3 1LR",
-    "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.713Z",
-    "soldOut": false,
-    "priceText": "£12",
-    "freeEntry": true,
-    "displayTime24": "22:30",
-    "displayDateTime24": "2026-12-12 22:30",
-    "type": null,
-    "distance": 2.502196797612888
-  },
-  {
-    "source": "Polar Bear Music Club",
-    "venue": "Polar Bear Music Club",
     "url": "https://www.polarbearmusicclub.co.uk/whatson/the-sesh-december-2026-tuesday-15th-live-music-every-week",
     "title": "THE SESH",
     "start": "2026-12-15T19:30:00.000Z",
@@ -30,7 +10,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.024Z",
+    "scrapedAt": "2026-12-13T06:06:11.814Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -54,7 +34,7 @@
         "url": "https://www.seetickets.com/event/jazz-cats-presents-christmas-at-the-polar-bear/polar-bear-music-club/3732227?preview=true"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:14.632Z",
+    "scrapedAt": "2026-12-13T06:06:12.128Z",
     "soldOut": false,
     "priceText": "£4.00",
     "freeEntry": false,
@@ -79,7 +59,7 @@
         "url": "https://www.seetickets.com/event/amy-s-winehouse-band/polar-bear-music-club/3732464"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:15.288Z",
+    "scrapedAt": "2026-12-13T06:06:12.394Z",
     "soldOut": false,
     "priceText": "£13",
     "freeEntry": false,
@@ -106,7 +86,7 @@
         "url": "https://www.seetickets.com/venue/polar-bear-music-club/25247"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:15.818Z",
+    "scrapedAt": "2026-12-13T06:06:13.006Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -127,7 +107,7 @@
     "timeText": "2:30 am",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:16.479Z",
+    "scrapedAt": "2026-12-13T06:06:13.301Z",
     "soldOut": false,
     "priceText": "£12",
     "freeEntry": true,
@@ -147,7 +127,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:16.742Z",
+    "scrapedAt": "2026-12-13T06:06:13.553Z",
     "soldOut": false,
     "priceText": "£5 on the door",
     "freeEntry": false,
@@ -169,7 +149,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:17.266Z",
+    "scrapedAt": "2026-12-13T06:06:13.889Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -188,7 +168,7 @@
     "timeText": "2:30 am",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:17.634Z",
+    "scrapedAt": "2026-12-13T06:06:14.168Z",
     "soldOut": false,
     "priceText": "£12",
     "freeEntry": true,
@@ -210,7 +190,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:17.906Z",
+    "scrapedAt": "2026-12-13T06:06:14.435Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -229,7 +209,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:18.567Z",
+    "scrapedAt": "2026-12-13T06:06:14.778Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -248,7 +228,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:19.170Z",
+    "scrapedAt": "2026-12-13T06:06:15.033Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -267,7 +247,7 @@
     "timeText": "2:30 am",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:19.826Z",
+    "scrapedAt": "2026-12-13T06:06:15.316Z",
     "soldOut": false,
     "priceText": "£12",
     "freeEntry": true,
@@ -287,7 +267,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:20.351Z",
+    "scrapedAt": "2026-12-13T06:06:15.585Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -306,7 +286,7 @@
     "timeText": "2:30 am",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:21.016Z",
+    "scrapedAt": "2026-12-13T06:06:16.014Z",
     "soldOut": false,
     "priceText": "£12",
     "freeEntry": true,
@@ -326,7 +306,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:21.574Z",
+    "scrapedAt": "2026-12-13T06:06:16.341Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -345,7 +325,7 @@
     "timeText": "2:30 am",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:22.218Z",
+    "scrapedAt": "2026-12-13T06:06:16.682Z",
     "soldOut": false,
     "priceText": "£12",
     "freeEntry": true,
@@ -365,7 +345,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:22.471Z",
+    "scrapedAt": "2026-12-13T06:06:16.943Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -393,7 +373,7 @@
         "url": "https://www.seetickets.com/venue/polar-bear-music-club/25247"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:22.751Z",
+    "scrapedAt": "2026-12-13T06:06:17.081Z",
     "soldOut": false,
     "priceText": "£12.00",
     "freeEntry": false,
@@ -413,7 +393,7 @@
     "timeText": "2:30 am",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:23.340Z",
+    "scrapedAt": "2026-12-13T06:06:17.522Z",
     "soldOut": false,
     "priceText": "£12",
     "freeEntry": true,
@@ -438,7 +418,7 @@
         "url": "https://twistednipple.seetickets.com/event/a-femme-centric-queer-tastic-party-part-4-/the-polar-bear-music-club/3723346"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:23.612Z",
+    "scrapedAt": "2026-12-13T06:06:17.820Z",
     "soldOut": false,
     "priceText": "£22.50",
     "freeEntry": false,
@@ -463,7 +443,7 @@
         "url": "https://www.seetickets.com/event/walt-disco/polar-bear-music-club/3717195"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:25.500Z",
+    "scrapedAt": "2026-12-13T06:06:18.011Z",
     "soldOut": false,
     "priceText": "£14",
     "freeEntry": false,
@@ -483,7 +463,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:26.199Z",
+    "scrapedAt": "2026-12-13T06:06:18.284Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -507,12 +487,31 @@
         "url": "https://www.seetickets.com/event/dan-tiernan-quartz-and-all/polar-bear-music-club/3673001"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:26.714Z",
+    "scrapedAt": "2026-12-13T06:06:18.604Z",
     "soldOut": false,
     "priceText": "£18",
     "freeEntry": false,
     "displayTime24": "19:30",
     "displayDateTime24": "2027-02-26 19:30",
+    "type": null,
+    "distance": 2.502196797612888
+  },
+  {
+    "source": "Polar Bear Music Club",
+    "venue": "Polar Bear Music Club",
+    "url": "https://www.polarbearmusicclub.co.uk/whatson/the-sesh-wildernesses-march-2027",
+    "title": "THE SESH",
+    "start": "2027-03-02T19:30:00.000Z",
+    "end": "2027-03-03T02:30:00.000Z",
+    "dateText": "2 March 2027",
+    "timeText": "7:30 pm",
+    "address": "229 Spring Bank, Hull, HU3 1LR",
+    "tickets": [],
+    "scrapedAt": "2026-12-13T06:06:18.859Z",
+    "soldOut": false,
+    "freeEntry": true,
+    "displayTime24": "19:30",
+    "displayDateTime24": "2027-03-02 19:30",
     "type": null,
     "distance": 2.502196797612888
   },
@@ -532,7 +531,7 @@
         "url": "https://www.seetickets.com/event/nontaines-d-c/polar-bear-music-club/3750808"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:27.330Z",
+    "scrapedAt": "2026-12-13T06:06:19.183Z",
     "soldOut": false,
     "priceText": "£15",
     "freeEntry": false,
@@ -552,7 +551,7 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:27.631Z",
+    "scrapedAt": "2026-12-13T06:06:19.444Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -576,7 +575,7 @@
         "url": "https://futuresound.seetickets.com/event/the-cases/polar-bear-music-club/3764201"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:28.242Z",
+    "scrapedAt": "2026-12-13T06:06:19.698Z",
     "soldOut": false,
     "priceText": "£12.50",
     "freeEntry": true,
@@ -596,91 +595,13 @@
     "timeText": "7:30 pm",
     "address": "229 Spring Bank, Hull, HU3 1LR",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:28.798Z",
+    "scrapedAt": "2026-12-13T06:06:19.953Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
     "displayDateTime24": "2027-04-27 19:30",
     "type": null,
     "distance": 2.502196797612888
-  },
-  {
-    "source": "Molly Mangan's",
-    "venue": "Molly Mangan's",
-    "url": "https://mollymangans.com/event/saturday-sing-around-session-hosted-by-lloyd-dobbs-andy-buckton-16/",
-    "title": "Saturday Sing-Around Session – hosted by Lloyd Dobbs & Andy Buckton",
-    "start": "2026-12-12T12:00:00.000Z",
-    "end": "2026-12-12T16:00:00.000Z",
-    "dateText": "12th December 2026",
-    "timeText": "",
-    "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
-    "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:12.625Z",
-    "soldOut": false,
-    "freeEntry": false,
-    "displayTime24": "12:00",
-    "displayDateTime24": "2026-12-12 12:00",
-    "type": [
-      "Karaoke"
-    ],
-    "distance": 2.6944565058735668
-  },
-  {
-    "source": "Molly Mangan's",
-    "venue": "Molly Mangan's",
-    "url": "https://mollymangans.com/event/lee-barraclough-9/",
-    "title": "Lee Barraclough",
-    "start": "2026-12-12T16:00:00.000Z",
-    "end": "2026-12-12T18:00:00.000Z",
-    "dateText": "12th December 2026",
-    "timeText": "",
-    "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
-    "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.043Z",
-    "soldOut": false,
-    "freeEntry": false,
-    "displayTime24": "16:00",
-    "displayDateTime24": "2026-12-12 16:00",
-    "type": null,
-    "distance": 2.6944565058735668
-  },
-  {
-    "source": "Molly Mangan's",
-    "venue": "Molly Mangan's",
-    "url": "https://mollymangans.com/event/christmas-carols-with-lesley-locke-2/",
-    "title": "Christmas Carols with Lesley Locke",
-    "start": "2026-12-12T19:00:00.000Z",
-    "end": "2026-12-12T21:00:00.000Z",
-    "dateText": "12th December 2026",
-    "timeText": "",
-    "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
-    "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:12.860Z",
-    "soldOut": false,
-    "freeEntry": false,
-    "displayTime24": "19:00",
-    "displayDateTime24": "2026-12-12 19:00",
-    "type": null,
-    "distance": 2.6944565058735668
-  },
-  {
-    "source": "Molly Mangan's",
-    "venue": "Molly Mangan's",
-    "url": "https://mollymangans.com/event/dylan-ward-53/",
-    "title": "Dylan Ward",
-    "start": "2026-12-12T22:00:00.000Z",
-    "end": "2026-12-13T01:00:00.000Z",
-    "dateText": "12th December 2026",
-    "timeText": "",
-    "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
-    "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:12.909Z",
-    "soldOut": false,
-    "freeEntry": false,
-    "displayTime24": "22:00",
-    "displayDateTime24": "2026-12-12 22:00",
-    "type": null,
-    "distance": 2.6944565058735668
   },
   {
     "source": "Molly Mangan's",
@@ -693,7 +614,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.114Z",
+    "scrapedAt": "2026-12-13T06:06:11.325Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "16:00",
@@ -712,7 +633,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:12.795Z",
+    "scrapedAt": "2026-12-13T06:06:11.261Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "19:00",
@@ -731,7 +652,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.488Z",
+    "scrapedAt": "2026-12-13T06:06:11.272Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "18:00",
@@ -750,7 +671,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.894Z",
+    "scrapedAt": "2026-12-13T06:06:11.627Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -769,7 +690,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.902Z",
+    "scrapedAt": "2026-12-13T06:06:11.205Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -788,7 +709,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.476Z",
+    "scrapedAt": "2026-12-13T06:06:11.236Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -807,7 +728,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.880Z",
+    "scrapedAt": "2026-12-13T06:06:12.066Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -826,7 +747,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:13.916Z",
+    "scrapedAt": "2026-12-13T06:06:12.004Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "17:00",
@@ -845,7 +766,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.773Z",
+    "scrapedAt": "2026-12-13T06:06:12.021Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "19:00",
@@ -864,7 +785,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.843Z",
+    "scrapedAt": "2026-12-13T06:06:11.859Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "21:00",
@@ -883,7 +804,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.831Z",
+    "scrapedAt": "2026-12-13T06:06:11.986Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "23:00",
@@ -902,7 +823,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.793Z",
+    "scrapedAt": "2026-12-13T06:06:12.050Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "16:00",
@@ -921,7 +842,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.878Z",
+    "scrapedAt": "2026-12-13T06:06:12.377Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "19:00",
@@ -940,7 +861,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:14.905Z",
+    "scrapedAt": "2026-12-13T06:06:12.344Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "21:00",
@@ -959,7 +880,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.690Z",
+    "scrapedAt": "2026-12-13T06:06:12.357Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "23:00",
@@ -978,7 +899,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.663Z",
+    "scrapedAt": "2026-12-13T06:06:12.878Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "16:00",
@@ -997,7 +918,7 @@
     "timeText": "",
     "address": "Molly Mangan's Irish Bar, 64-70 Newland Avenue, Hull, East Yorkshire, HU5 3AB",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.131Z",
+    "scrapedAt": "2026-12-13T06:06:12.850Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "17:00",
@@ -1016,7 +937,7 @@
     "timeText": "",
     "address": "112 Newland Avenue, Hull, HU5 3AA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:20.524Z",
+    "scrapedAt": "2026-12-13T06:06:20.796Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -1037,7 +958,7 @@
     "timeText": "",
     "address": "112 Newland Avenue, Hull, HU5 3AA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:20.524Z",
+    "scrapedAt": "2026-12-13T06:06:20.797Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -1056,7 +977,7 @@
     "timeText": "8:00 PM",
     "address": "112 Newland Avenue, Hull, HU5 3AA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:22.676Z",
+    "scrapedAt": "2026-12-13T06:06:23.301Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -1075,7 +996,7 @@
     "timeText": "",
     "address": "112 Newland Avenue, Hull, HU5 3AA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:20.524Z",
+    "scrapedAt": "2026-12-13T06:06:20.797Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "20:00",
@@ -1096,7 +1017,7 @@
     "timeText": "",
     "address": "112 Newland Avenue, Hull, HU5 3AA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:20.524Z",
+    "scrapedAt": "2026-12-13T06:06:20.797Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "13:00",
@@ -1115,7 +1036,7 @@
     "timeText": "19:30:00",
     "address": "Queens Rd, Hull HU5 2PY",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:10.988Z",
+    "scrapedAt": "2026-12-13T06:06:09.880Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "19:30",
@@ -1137,7 +1058,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.108Z",
+    "scrapedAt": "2026-12-13T06:06:11.413Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1158,7 +1079,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.108Z",
+    "scrapedAt": "2026-12-13T06:06:11.413Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1179,7 +1100,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.108Z",
+    "scrapedAt": "2026-12-13T06:06:11.414Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1200,7 +1121,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.109Z",
+    "scrapedAt": "2026-12-13T06:06:11.414Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1221,7 +1142,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.109Z",
+    "scrapedAt": "2026-12-13T06:06:11.414Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1242,7 +1163,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.109Z",
+    "scrapedAt": "2026-12-13T06:06:11.415Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1263,7 +1184,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.109Z",
+    "scrapedAt": "2026-12-13T06:06:11.415Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1284,7 +1205,7 @@
     "timeText": "20:00",
     "address": "16-20 Princes Ave, Hull HU5 3QA",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:15.109Z",
+    "scrapedAt": "2026-12-13T06:06:11.416Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "20:00",
@@ -1293,58 +1214,6 @@
       "Live Music"
     ],
     "distance": 2.8356611531925404
-  },
-  {
-    "source": "Union Mash Up",
-    "venue": "Union Mash Up",
-    "url": "https://unionmashup.co.uk/events/pop3-downstairs/?occurrence=2026-12-12",
-    "title": "POP3 (Downstairs)",
-    "start": "2026-12-12T18:00:00.000Z",
-    "end": null,
-    "dateText": "12 Dec 2026",
-    "timeText": "6:00 pm",
-    "address": "22-24 Princes Ave, Hull, HU5 3QA",
-    "tickets": [
-      {
-        "label": "iCal",
-        "url": "https://unionmashup.co.uk/?method=ical&id=7579&occurrence=2026-12-12"
-      }
-    ],
-    "scrapedAt": "2026-12-12T06:06:18.098Z",
-    "soldOut": false,
-    "priceText": "£5",
-    "freeEntry": false,
-    "displayTime24": "18:00",
-    "displayDateTime24": "2026-12-12 18:00",
-    "type": null,
-    "distance": 2.9579676894117712
-  },
-  {
-    "source": "Union Mash Up",
-    "venue": "Union Mash Up",
-    "url": "https://unionmashup.co.uk/events/mojo-rb-club-7/?occurrence=2026-12-12",
-    "title": "MOJO R%26B CLUB",
-    "start": "2026-12-12T20:00:00.000Z",
-    "end": null,
-    "dateText": "12 Dec 2026",
-    "timeText": "8:00 pm",
-    "address": "22-24 Princes Ave, Hull, HU5 3QA",
-    "tickets": [
-      {
-        "label": "iCal",
-        "url": "https://unionmashup.co.uk/?method=ical&id=7079&occurrence=2026-12-12"
-      }
-    ],
-    "scrapedAt": "2026-12-12T06:06:19.875Z",
-    "soldOut": false,
-    "priceText": "£5",
-    "freeEntry": false,
-    "displayTime24": "20:00",
-    "displayDateTime24": "2026-12-12 20:00",
-    "type": [
-      "Party"
-    ],
-    "distance": 2.9579676894117712
   },
   {
     "source": "Union Mash Up",
@@ -1362,7 +1231,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7645&occurrence=2026-12-17"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:18.560Z",
+    "scrapedAt": "2026-12-13T06:06:15.794Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1387,7 +1256,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7612&occurrence=2026-12-18"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:17.690Z",
+    "scrapedAt": "2026-12-13T06:06:18.035Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": true,
@@ -1414,7 +1283,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7611&occurrence=2026-12-19"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:20.674Z",
+    "scrapedAt": "2026-12-13T06:06:16.491Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1439,7 +1308,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7580&occurrence=2027-02-12"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:23.955Z",
+    "scrapedAt": "2026-12-13T06:06:20.163Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1464,7 +1333,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7526&occurrence=2027-02-13"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:23.465Z",
+    "scrapedAt": "2026-12-13T06:06:20.746Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": true,
@@ -1489,7 +1358,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7624&occurrence=2027-02-19"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:23.587Z",
+    "scrapedAt": "2026-12-13T06:06:20.202Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1514,7 +1383,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7527&occurrence=2027-04-03"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:25.474Z",
+    "scrapedAt": "2026-12-13T06:06:21.606Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": true,
@@ -1539,7 +1408,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7661&occurrence=2027-04-24"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:24.928Z",
+    "scrapedAt": "2026-12-13T06:06:22.154Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1564,7 +1433,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7525&occurrence=2027-05-02"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:24.962Z",
+    "scrapedAt": "2026-12-13T06:06:21.575Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1589,7 +1458,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7584&occurrence=2027-05-29"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:25.464Z",
+    "scrapedAt": "2026-12-13T06:06:23.481Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1616,7 +1485,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7528&occurrence=2027-06-05"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:25.509Z",
+    "scrapedAt": "2026-12-13T06:06:22.946Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": true,
@@ -1641,7 +1510,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7585&occurrence=2027-07-31"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:26.287Z",
+    "scrapedAt": "2026-12-13T06:06:22.927Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1668,7 +1537,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7586&occurrence=2027-09-11"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:26.303Z",
+    "scrapedAt": "2026-12-13T06:06:24.271Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1695,7 +1564,7 @@
         "url": "https://unionmashup.co.uk/?method=ical&id=7583&occurrence=2027-12-11"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:26.838Z",
+    "scrapedAt": "2026-12-13T06:06:24.281Z",
     "soldOut": false,
     "priceText": "£5",
     "freeEntry": false,
@@ -1705,72 +1574,6 @@
       "Party"
     ],
     "distance": 2.9579676894117712
-  },
-  {
-    "source": "The Welly Club",
-    "venue": "The Welly Club",
-    "url": "https://www.giveitsomewelly.com/event/the-total-stone-roses/",
-    "title": "The Total Stone Roses + Oaysis",
-    "start": "2026-12-12T19:00:00.000Z",
-    "end": "2026-12-12T23:00:00.000Z",
-    "dateText": "Sat 12th Dec",
-    "timeText": "7:00 pm",
-    "address": "105-107 Beverley Rd, Hull, HU3 1TS",
-    "tickets": [
-      {
-        "label": "The Total Stone Roses + Oaysis",
-        "url": "https://www.fatsoma.com/e/o7nmffe1/the-total-stone-roses-oaysis"
-      },
-      {
-        "label": "Buy from See Tickets",
-        "url": "https://www.seetickets.com/event/the-total-stone-roses/the-welly-2/3639444"
-      },
-      {
-        "label": "Built by Fatsoma",
-        "url": "https://www.fatsoma.com/"
-      }
-    ],
-    "scrapedAt": "2026-12-12T06:06:13.445Z",
-    "soldOut": false,
-    "priceText": "£22.50",
-    "freeEntry": false,
-    "displayTime24": "19:00",
-    "displayDateTime24": "2026-12-12 19:00",
-    "type": null,
-    "distance": 3.1041171016001994
-  },
-  {
-    "source": "The Welly Club",
-    "venue": "The Welly Club",
-    "url": "https://www.giveitsomewelly.com/event/stop-making-sense-live/",
-    "title": "Stop Making Sense Live",
-    "start": "2026-12-12T19:00:00.000Z",
-    "end": "2026-12-12T23:00:00.000Z",
-    "dateText": "19th October 1984",
-    "timeText": "7:00 pm",
-    "address": "105-107 Beverley Rd, Hull, HU3 1TS",
-    "tickets": [
-      {
-        "label": "Stop Making Sense Live",
-        "url": "https://www.fatsoma.com/e/rme2patc/stop-making-sense-live"
-      },
-      {
-        "label": "Buy from See Tickets",
-        "url": "https://www.seetickets.com/event/stop-making-sense-live/the-welly/3669706"
-      },
-      {
-        "label": "Built by Fatsoma",
-        "url": "https://www.fatsoma.com/"
-      }
-    ],
-    "scrapedAt": "2026-12-12T06:06:13.302Z",
-    "soldOut": false,
-    "priceText": "£23.50",
-    "freeEntry": false,
-    "displayTime24": "19:00",
-    "displayDateTime24": "2026-12-12 19:00",
-    "type": null,
-    "distance": 3.1041171016001994
   },
   {
     "source": "The Welly Club",
@@ -1796,7 +1599,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:12.449Z",
+    "scrapedAt": "2026-12-13T06:06:11.151Z",
     "soldOut": false,
     "priceText": "£10",
     "freeEntry": false,
@@ -1829,7 +1632,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:13.305Z",
+    "scrapedAt": "2026-12-13T06:06:12.243Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "19:00",
@@ -1861,7 +1664,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:12.476Z",
+    "scrapedAt": "2026-12-13T06:06:11.297Z",
     "soldOut": false,
     "priceText": "£10",
     "freeEntry": false,
@@ -1894,7 +1697,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:13.351Z",
+    "scrapedAt": "2026-12-13T06:06:12.252Z",
     "soldOut": true,
     "priceText": "£9.00",
     "freeEntry": false,
@@ -1930,7 +1733,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:14.541Z",
+    "scrapedAt": "2026-12-13T06:06:12.270Z",
     "soldOut": false,
     "priceText": "£30.00",
     "freeEntry": false,
@@ -1963,7 +1766,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:14.419Z",
+    "scrapedAt": "2026-12-13T06:06:12.435Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "14:00",
@@ -1995,7 +1798,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:14.421Z",
+    "scrapedAt": "2026-12-13T06:06:14.407Z",
     "soldOut": false,
     "priceText": "£16.00",
     "freeEntry": false,
@@ -2028,7 +1831,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:15.088Z",
+    "scrapedAt": "2026-12-13T06:06:13.071Z",
     "soldOut": false,
     "priceText": "£49.00",
     "freeEntry": false,
@@ -2061,7 +1864,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:14.399Z",
+    "scrapedAt": "2026-12-13T06:06:13.864Z",
     "soldOut": false,
     "priceText": "£18.50",
     "freeEntry": false,
@@ -2094,7 +1897,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:14.924Z",
+    "scrapedAt": "2026-12-13T06:06:13.867Z",
     "soldOut": true,
     "priceText": "£15.00",
     "freeEntry": false,
@@ -2127,7 +1930,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:16.005Z",
+    "scrapedAt": "2026-12-13T06:06:13.872Z",
     "soldOut": false,
     "priceText": "£18.00",
     "freeEntry": false,
@@ -2160,7 +1963,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:16.026Z",
+    "scrapedAt": "2026-12-13T06:06:13.868Z",
     "soldOut": false,
     "priceText": "£15.00",
     "freeEntry": false,
@@ -2193,7 +1996,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:16.020Z",
+    "scrapedAt": "2026-12-13T06:06:15.545Z",
     "soldOut": false,
     "priceText": "£16.00",
     "freeEntry": false,
@@ -2226,7 +2029,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:15.710Z",
+    "scrapedAt": "2026-12-13T06:06:15.229Z",
     "soldOut": false,
     "priceText": "£1000",
     "freeEntry": false,
@@ -2259,7 +2062,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:16.088Z",
+    "scrapedAt": "2026-12-13T06:06:15.608Z",
     "soldOut": true,
     "priceText": "£9.00",
     "freeEntry": false,
@@ -2295,7 +2098,7 @@
         "url": "https://www.fatsoma.com/"
       }
     ],
-    "scrapedAt": "2026-12-12T06:06:16.037Z",
+    "scrapedAt": "2026-12-13T06:06:15.629Z",
     "soldOut": false,
     "priceText": "£16.50",
     "freeEntry": false,
@@ -2303,26 +2106,6 @@
     "displayDateTime24": "2027-05-01 19:00",
     "type": null,
     "distance": 3.1041171016001994
-  },
-  {
-    "source": "The Adelphi Club",
-    "venue": "The New Adelphi Club",
-    "url": "https://www.theadelphi.com/events/fonda-500-christmas-special-3/",
-    "title": "Fonda 500 – Christmas Special",
-    "start": "2026-12-12T20:00:00.000Z",
-    "end": null,
-    "dateText": "12 December 2026",
-    "timeText": "20:00",
-    "address": "89 De Grey Street, Hull, HU5 2RU",
-    "tickets": [],
-    "scrapedAt": "2026-10-15T13:58:33.845Z",
-    "soldOut": false,
-    "priceText": "£10 Adv",
-    "freeEntry": false,
-    "displayTime24": "20:00",
-    "displayDateTime24": "2026-12-12 20:00",
-    "type": null,
-    "distance": 3.6881520812774635
   },
   {
     "source": "The Adelphi Club",
@@ -2619,26 +2402,6 @@
     "distance": 3.6881520812774635
   },
   {
-    "source": "Soul 45",
-    "venue": "Soul 45",
-    "url": "https://www.soul45.bar/events/lznby-x-zachariah",
-    "title": "LZNBY x ZACHARIAH",
-    "start": "2026-12-12T18:00:00.000Z",
-    "end": "2026-12-13T00:00:00.000Z",
-    "dateText": "Saturday 12th December 2026",
-    "timeText": "18:00",
-    "address": "45 Newland Ave, Hull HU5 3BE",
-    "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:16.752Z",
-    "soldOut": false,
-    "freeEntry": true,
-    "displayTime24": "18:00",
-    "displayDateTime24": "2026-12-12 18:00",
-    "description": "Join LZNBY and Zachariah at Soul 45 for a Saturday night session running through to midnight.\nDJs / Artists: LZNBY x ZACHARIAH",
-    "type": null,
-    "distance": null
-  },
-  {
     "source": "Gardeners Arms",
     "venue": "Gardeners Arms",
     "url": "https://gardeners-arms.designmynight.com/67bc5c8046b55016721e4aa7/quiz-night",
@@ -2649,7 +2412,7 @@
     "timeText": "20:00",
     "address": "The Gardeners Arms, Hull HU5",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:11.191Z",
+    "scrapedAt": "2026-12-13T06:06:09.512Z",
     "soldOut": false,
     "priceText": "£3.25",
     "freeEntry": true,
@@ -2672,7 +2435,7 @@
     "timeText": "17.00.00",
     "address": "50-54 Princes Avenue, Hull, United Kingdom",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:11.644Z",
+    "scrapedAt": "2026-12-13T06:06:10.045Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "17:00",
@@ -2690,7 +2453,7 @@
     "timeText": "12.00.00",
     "address": "50-54 Princes Avenue, Hull, United Kingdom",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:11.644Z",
+    "scrapedAt": "2026-12-13T06:06:10.046Z",
     "soldOut": false,
     "freeEntry": false,
     "displayTime24": "12:00",
@@ -2708,7 +2471,7 @@
     "timeText": "19:30",
     "address": "Queens Hotel, Queens Road, Hull HU5 2RG",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:16.487Z",
+    "scrapedAt": "2026-12-13T06:06:14.401Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:30",
@@ -2729,7 +2492,7 @@
     "timeText": "19:00",
     "address": "45 Newland Ave, Hull HU5 3BE",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:16.753Z",
+    "scrapedAt": "2026-12-13T06:06:14.703Z",
     "soldOut": false,
     "freeEntry": true,
     "displayTime24": "19:00",
@@ -2750,7 +2513,7 @@
     "timeText": "",
     "address": "45 Newland Ave, Hull HU5 3BE",
     "tickets": [],
-    "scrapedAt": "2026-12-12T06:06:16.753Z",
+    "scrapedAt": "2026-12-13T06:06:14.703Z",
     "soldOut": false,
     "freeEntry": true,
     "description": "Burnt Toast is back! After a really great first night they will be doing the last Friday of the month going forward. Make sure you get yourselves down as it is a really great vibe with 3 fantastic DJs playing vinyl.\nDJs / Artists: 3 fantastic DJs playing vinyl",
