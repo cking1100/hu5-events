@@ -68,13 +68,15 @@ function generateCalendarFile(events) {
   // Convert events to ics format
   const icsEvents = datedEvents
     .map((evt) => {
-      const start = dayjs(evt.start).tz(TZ);
+      const start = dayjs.utc(evt.start);
       if (!start.isValid()) return null;
 
       // Default 2-hour duration if no end time
-      const end = evt.end ? dayjs(evt.end).tz(TZ) : start.add(2, "hour");
+      const end = evt.end ? dayjs.utc(evt.end) : start.add(2, "hour");
 
       return {
+        // ics defaults to the host timezone; end inherits the start input type.
+        startInputType: "utc",
         start: [
           start.year(),
           start.month() + 1,
@@ -4363,6 +4365,7 @@ export { scrapeTPR, scrapePolarBear, scrapeAdelphi, scrapeQueensHotel, scrapeWel
 export { toISO, inferYearAndTime, buildEvent, detectEventType };
 export { fetchWithTimeout };
 export { venueClockISO };
+export { generateCalendarFile };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   main();
